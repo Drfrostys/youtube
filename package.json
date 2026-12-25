@@ -1,0 +1,25 @@
+{
+  "name": "youtube-explainer-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "132 deterministic pure-code YouTube explainer, 3D launch, CLI demo, and Shorts video templates with zero AI cost.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "test": "npm run typecheck && npm run test:unit",
+    "build": "vite build && node scripts/build-offline.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4174"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/pngjs": "^6.0.5",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
