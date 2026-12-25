@@ -65,8 +65,8 @@ jobs:
           ### Highlights
           - **132 deterministic templates**: Includes 32 3D developer launches, 24 CLI & terminal demos, 24 YouTube Shorts (9:16), 20 data & chart animations, 20 explainers & diagrams, and 12 hook/title cards.
           - **Zero AI generation cost**: Pure TypeScript + Canvas 2D + projected 3D geometry running entirely in your browser.
-          - **Live customization & local export**: Edit headlines, subtitles, badges, metrics, CLI commands, colors, speed, and aspect ratio (`16:9` / `9:16`), then export PNG frames, WebM recordings (where supported), or JSON scene configs locally.
-          - **Trilingual & RTL ready**: Full **English**, **French**, and **Arabic (`dir="rtl"`)** support.
+          - **Live customization & local export**: Edit headlines, subtitles, badges, metrics, CLI commands, colors, speed, and aspect ratio (\`16:9\` / \`9:16\`), then export PNG frames, WebM recordings (where supported), or JSON scene configs locally.
+          - **Trilingual & RTL ready**: Full **English**, **French**, and **Arabic (\`dir="rtl"\`)** support.
           - **Standalone offline HTML**: Download \`explainer-studio-offline.html\` and run locally via \`file://\` with zero server and zero network requests.
 
           ### Offline Checksum Verification
